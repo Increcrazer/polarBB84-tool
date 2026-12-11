@@ -1,3 +1,22 @@
+# PolarBB84 综合采集与分析工具
+
+用于偏振调制 BB84 量子光源的在线调试、CSV 采集与离线性能分析。Python 版本通过 `run_pbb84.py` 启动，集成 Scope、LD、SDV、PNRL、偏振投影、门宽分析与 SDVPNRL 面板。
+
+## Windows EXE 便携版
+
+从本仓库的 [Releases](https://github.com/Increcrazer/polarBB84-tool/releases) 下载发布附件 `PBB84-Windows-x64.zip`，完整解压到可写目录，然后双击 `PBB84.exe`。离线分析已内置 Python 和计算依赖，软件使用与主窗口一致的默认 PBB84 图标。
+
+1. 在窗口顶部选择工作/数据目录。
+2. 进入「PNRL数据处理」，输入 `01` 可读取 `CH1-01.csv` 到 `CH4-01.csv`。发布包中的 `examples` 目录提供示例数据。
+3. 设置频率、寻峰间距、门宽和探测效率，再运行分析。PNRL 默认通道延时为 0，已有同步数据可直接分析。
+4. 在「PNRL投影」查看 CH12、CH34 的 0°–360° 双通道夹角，以及四通道 Stokes 真实偏振投影。
+
+在线采集需要另外安装 Swabian 官方 Time Tagger Software、驱动并连接设备。EXE 通过官方安装目录或 `TIMETAGGER_INSTALL_PATH` 加载 SDK，SDK 的 Python 接口须兼容构建所用的 Python 3.8 x64。硬件连接状态在软件内显示，未安装 SDK 时支持离线分析和模拟示波器。
+
+详细说明见 [Python 使用与打包说明](README_PYTHON.md)。下文保留 MATLAB 版本的参数与面板说明。
+
+---
+
 # PBB84analysis 更新说明
 ## V2.3
 - importdata读取换成readmatrix，对于大型excel读取速度更快
