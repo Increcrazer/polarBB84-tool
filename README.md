@@ -13,8 +13,6 @@
 
 在线采集需要另外安装 Swabian 官方 Time Tagger Software、驱动并连接设备。EXE 通过官方安装目录或 `TIMETAGGER_INSTALL_PATH` 加载 SDK，SDK 的 Python 接口须兼容构建所用的 Python 3.8 x64。硬件连接状态在软件内显示，未安装 SDK 时支持离线分析和模拟示波器。
 
-详细说明见 [Python 使用与打包说明](README_PYTHON.md)。下文保留 MATLAB 版本的参数与面板说明。
-
 ---
 
 # PBB84analysis 更新说明
