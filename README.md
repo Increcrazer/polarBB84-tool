@@ -2,7 +2,7 @@
 
 > **designed by laowang**
 
-面向偏振调制诱骗态 BB84 量子光源的一体化**在线示波调试、TDC 数据采集与离线性能分析**平台。当前版本已全面重构为高性能 Python（PyQt5 + NumPy/SciPy + Matplotlib）工程，统一由 `run_pbb84.py`（或 Windows 便携版 `PBB84.exe`）启动，未连接 TDC 硬件时亦可完整运行全部离线分析功能。可在release页面下载。
+面向偏振调制诱骗态 BB84 量子光源的一体化**在线示波调试、TDC 数据采集与离线性能分析**平台。当前版本已全面重构为高性能 Python（PyQt5 + NumPy/SciPy + Matplotlib）工程，统一由 `run_pbb84.py`（或 Windows 便携版 `PBB84.exe`）启动，未连接 TDC 硬件时亦可完整运行全部离线分析功能。
 
 ---
 
